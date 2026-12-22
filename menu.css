@@ -1,0 +1,31 @@
+.menubtns{
+    display: flex;
+    flex-direction: column;
+    float: left;
+}
+.menubtns button{
+    margin: 5%;
+    padding: 4%;
+    font-size: 108%;
+    background-color: #44ac47;
+    color: white;
+    border: none;
+    cursor: pointer;
+    width:99%;
+}
+.nav{
+    display: flex;
+    flex-direction: row;
+    box-shadow: inset;
+}
+.mainarea{
+    display: flex;
+    flex-direction: column;
+   box-shadow: 5px 4px 8px 6px rgba(0, 0, 0, 0.2);
+   height: 420px;
+   margin-left: 25%;
+   overflow-y:scroll;
+   overflow-x:hidden;
+}
+
+
